@@ -27,3 +27,6 @@ be reset: do not use it for real value.
   [protocol specification](https://github.com/steinchain/stein-chain/blob/main/docs/SPEC.md).
 - [stein-wallet](https://github.com/steinchain/stein-wallet): the browser
   wallet. Keys are made and kept in the browser.
+- [stein-agent](https://github.com/steinchain/stein-agent): a prototype agent
+  with a wallet of its own. It reads the chain through a node and signs its
+  own STEIN transfers, within limits its operator sets.
