@@ -29,17 +29,17 @@ the **[protocol specification](https://github.com/steinchain/stein-chain/blob/ma
 
 ## Repositories
 
-**[stein-chain](https://github.com/steinchain/stein-chain)** is the node, the
+**[Stein Chain](https://github.com/steinchain/stein-chain)** is the node, the
 `stein` command-line wallet and the explorer, written in Rust.
 
-**[stein-wallet](https://github.com/steinchain/stein-wallet)** is the browser
+**[Stein Wallet](https://github.com/steinchain/stein-wallet)** is the browser
 wallet.
 
-**[stein-agent](https://github.com/steinchain/stein-agent)** is a prototype
+**[Stein Agent](https://github.com/steinchain/stein-agent)** is a prototype
 agent with a wallet of its own. It reads the chain through a node and signs
 its own STEIN transfers, within limits its operator sets.
 
-**[open-agent-runtime](https://github.com/steinchain/open-agent-runtime)** is
+**[Open Agent Runtime](https://github.com/steinchain/open-agent-runtime)** is
 the runtime the agent runs on: an open-source runtime for AI agents, and the
 format they are written in. An agent is an ordinary JavaScript package.
 
