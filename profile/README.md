@@ -45,4 +45,5 @@ format they are written in. An agent is an ordinary JavaScript package.
 
 ## Follow
 
-Updates are posted by **[@steinscan](https://x.com/steinscan)** on X.
+Updates are posted by **[@steinscan](https://x.com/steinscan)** on X and in the
+**[Stein Chain channel](https://t.me/steinchain)** on Telegram.
