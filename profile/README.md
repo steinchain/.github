@@ -39,6 +39,10 @@ wallet.
 agent with a wallet of its own. It reads the chain through a node and signs
 its own STEIN transfers, within limits its operator sets.
 
+**[open-agent-runtime](https://github.com/steinchain/open-agent-runtime)** is
+the runtime the agent runs on: an open-source runtime for AI agents, and the
+format they are written in. An agent is an ordinary JavaScript package.
+
 ## Follow
 
 Updates are posted by **[@steinscan](https://x.com/steinscan)** on X.
